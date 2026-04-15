@@ -18,3 +18,9 @@ id = "Rs5wHIc27ujvTUnTwyKXE"
 uri = "file://artifacts/french-barber/public/hero-3.png"
 type = "image"
 title = "Face mask skincare moody"
+
+[[generated]]
+id = "Nw174oqM6mzeU0HmRgxnD"
+uri = "file://attached_assets/generated_images/generated_image.png"
+type = "image"
+title = "generated_image"

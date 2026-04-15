@@ -15,11 +15,11 @@ paths = [ "/" ]
 localPort = 22758
 
 [services.development]
-run = "pnpm --filter @workspace/french-barber run dev"
+run = "pnpm run dev"
 
 [services.production]
-build = [ "pnpm", "--filter", "@workspace/french-barber", "run", "build" ]
-publicDir = "artifacts/french-barber/dist/public"
+build = [ "pnpm", "run", "build" ]
+publicDir = "dist/public"
 serve = "static"
 
 [[services.production.rewrites]]
