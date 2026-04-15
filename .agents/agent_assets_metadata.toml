@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "pnnue1c3304hnM-bE6r8u"
+uri = "file://artifacts/french-barber/public/hero-1.png"
+type = "image"
+title = "Fresh fade haircut moody"
+
+[[generated]]
+id = "y6iOyDt8cOy_eRkgV6QYN"
+uri = "file://artifacts/french-barber/public/hero-2.png"
+type = "image"
+title = "Sharp beard trim moody"
+
+[[generated]]
+id = "Rs5wHIc27ujvTUnTwyKXE"
+uri = "file://artifacts/french-barber/public/hero-3.png"
+type = "image"
+title = "Face mask skincare moody"

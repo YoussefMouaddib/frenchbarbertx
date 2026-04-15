@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "French Barber & Beauty Salon"
+version = "1.0.0"
+id = "artifacts/french-barber"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22758
+
+[services.development]
+run = "pnpm --filter @workspace/french-barber run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/french-barber", "run", "build" ]
+publicDir = "artifacts/french-barber/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22758"
+BASE_PATH = "/"
